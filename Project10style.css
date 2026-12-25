@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Main Navbar (Desktop View) */
+.navbar {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222222;
+    color: #ffffff;
+    padding: 1rem 1.5rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Hide the checkbox always */
+#menu-toggle {
+    display: none;
+}
+
+/* Hide hamburger icon on desktop */
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Desktop Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+.nav-links a:hover {
+    color: #ffcc00;
+}
+
+/* Cart & Login */
+.nav-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-actions a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.nav-actions a:hover {
+    color: #ffcc00;
+}
+
+/* Welcome Section */
+.welcome {
+    padding: 2rem;
+}
+
+.welcome h1 {
+    margin-bottom: 0.5rem;
+}
+
+/* Mobile View (768px and smaller) */
+@media (max-width: 768px) {
+    /* Show hamburger icon in the center */
+    .hamburger {
+        display: block;
+    }
+
+    /* Hide links by default and style as dropdown */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #333333;
+        padding: 1.2rem 0;
+        gap: 1.2rem;
+    }
+
+    /* Checkbox Hack: Show menu when checkbox is checked */
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
