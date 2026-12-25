@@ -1,11 +1,10 @@
-/* Main outer box */
 .container {
     border: 2px solid black;
     padding: 15px;
     font-family: Arial, sans-serif;
 }
 
-/* 1. BLOCK: Full-width header banner */
+
 header {
     display: block;
     background-color: #d3d3d3;
@@ -16,20 +15,20 @@ header {
     margin-bottom: 15px;
 }
 
-/* 2. INLINE: Highlighted word inside the header line */
+
 header span {
     display: inline;
     color: red;
 }
 
-/* Remove default bullet points and spacing from lists */
+
 nav ul {
     list-style-type: none;
     padding: 0;
     margin: 0 0 15px 0;
 }
 
-/* 3. INLINE-BLOCK: Horizontal menu items with box sizing */
+
 .inline-block-menu li {
     display: inline-block;
     margin-right: 10px;
@@ -44,7 +43,7 @@ nav ul {
     border-radius: 3px;
 }
 
-/* 4. FLOAT: Arranges second menu row side by side */
+
 .float-menu li {
     float: left;
     margin-right: 10px;
@@ -59,7 +58,7 @@ nav ul {
     border-radius: 3px;
 }
 
-/* 5. CLEAR: Prevents layout collapse or overlap after float */
+
 .clear {
     clear: both;
 }
