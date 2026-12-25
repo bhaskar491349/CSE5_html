@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Room Booking Form</title>
+</head>
+<body style="text-align: center;">
+
+    <!-- Main box with a simple black border to match the manual output -->
+    <div style="border: 2px solid black; width: 450px; margin: 20px auto; padding: 20px;">
+        
+        <h1>Hotel Room Booking Form</h1>
+
+        <form action="#" method="post">
+
+            <!-- Full Name -->
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required>
+            <br><br>
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <!-- Phone -->
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required>
+            <br><br>
+
+            <!-- Check-in Date -->
+            <label for="checkin">Check-in Date:</label>
+            <input type="date" id="checkin" name="checkin" required>
+            <br><br>
+
+            <!-- Check-out Date -->
+            <label for="checkout">Check-out Date:</label>
+            <input type="date" id="checkout" name="checkout" required>
+            <br><br>
+
+            <!-- Room Type Dropdown -->
+            <label for="room">Room Type:</label>
+            <select id="room" name="room">
+                <option value="single">Single Room</option>
+                <option value="double">Double Room</option>
+                <option value="deluxe">Deluxe Room</option>
+                <option value="suite">Suite</option>
+            </select>
+            <br><br>
+
+            <!-- Number of Guests -->
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="1" max="10" style="width: 60px;">
+            <br><br>
+
+            <!-- Special Requests Multi-line Box -->
+            <label for="requests">Special Requests:</label><br>
+            <textarea id="requests" name="requests" rows="4" cols="45"></textarea>
+            <br><br>
+
+            <!-- Submit and Reset Buttons -->
+            <button type="submit">Book Now</button>
+            <button type="reset">Reset Form</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
+
+BHASKAR
+CSE-5
+2026B01010136
