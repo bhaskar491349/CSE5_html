@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile Cards - Flexbox</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Flex Container holding all three cards */
+        .card-container {
+            display: flex;
+            flex-direction: row;       /* Places cards side by side */
+            justify-content: center;   /* Centers cards horizontally */
+            align-items: center;       /* Centers cards vertically */
+            flex-wrap: wrap;           /* Moves cards to next line on small screens */
+            gap: 25px;                 /* Space between each card */
+            padding: 30px;
+            border: 2px solid #222;
+            background-color: #ffffff;
+        }
+
+        /* Individual Student Card */
+        .card {
+            background-color: #ffffff;
+            width: 220px;
+            padding: 25px 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+            text-align: center;
+        }
+
+        /* Blue Circle Avatar with Initials */
+        .avatar {
+            width: 70px;
+            height: 70px;
+            background-color: #007bff;
+            color: #ffffff;
+            border-radius: 50%;        /* Turns a square into a perfect circle */
+            font-size: 22px;
+            font-weight: bold;
+            margin: 0 auto 15px auto;
+
+            /* Flexbox inside the circle to center the initials */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card h3 {
+            margin: 10px 0 6px 0;
+            font-size: 18px;
+            color: #111111;
+        }
+
+        .card p {
+            margin: 4px 0;
+            font-size: 14px;
+            color: #555555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <div class="avatar">AK</div>
+            <h3>Akshay Kumar</h3>
+            <p>B.Tech - CSE</p>
+            <p>Roll No: 21CS1007</p>
+            <p>1st Year</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <div class="avatar">NM</div>
+            <h3>Narandra Modi</h3>
+            <p>B.Tech - IT</p>
+            <p>Roll No: 21IT1012</p>
+            <p>1st Year</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <div class="avatar">RG</div>
+            <h3>Rahul Gandhi</h3>
+            <p>B.Tech - ECE</p>
+            <p>Roll No: 21EC1009</p>
+            <p>1st Year</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+Bhaskar cse5 2026b01010136
